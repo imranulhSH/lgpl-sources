@@ -7,8 +7,9 @@ libbluray, libudfread and dav1d code inside Nsuve for Apple Vision Pro.
 
 ## Which app builds use it
 
-Nsuve for Apple Vision Pro, from its first distributed build. No build has been
-distributed yet; the version and build number are added here when one ships.
+Nsuve for Apple Vision Pro 1.2.1 (build 1) through 1.2.5 (build 1). From version
+1.2.6 (build 1), the app uses `visionos-ffmpeg-static-2026.12.10-3a8d1a22` (the same sources and patches, built with
+Xcode 27.2).
 The app's source pins the recipe in `build/nsurator-visionos-native/` from commit
 `8f708bf` on, and its builds link the libraries that recipe made on
 2026-11-12.
@@ -163,8 +164,8 @@ yourself.
 本目录和同名 Release 是 Nsuve Apple Vision Pro 版中 FFmpeg 8.1.2、
 libbluray 1.4.1、libudfread 1.2.0、dav1d 1.5.3 的对应源码。
 
-- 适用版本：Apple Vision Pro 版从第一个对外发布的构建起使用这套库；目前还没有对外
-  发布过，发布时在这里补上版本号和构建号。应用源码从提交 `8f708bf` 起固定使用
+- 适用版本：Nsuve Apple Vision Pro 版 1.2.1（build 1）至 1.2.5（build 1）使用这套库；
+  从 1.2.6（build 1）起改用 `visionos-ffmpeg-static-2026.12.10-3a8d1a22`（源码与补丁相同，以 Xcode 27.2 构建）。应用源码从提交 `8f708bf` 起固定使用
   `build/nsurator-visionos-native/` 里的构建配方，链接这套配方 2026-11-12 构建出的库。
 - 本 Release 取代 `visionos-ffmpeg-static-2026.11.11-e9f11afc`（那一版没有被任何对外发布的构建用过）：上游源码包、
   配置参数和原有的 17 个补丁都相同，另外加了播放内核的两个 FFmpeg 补丁：Matroska

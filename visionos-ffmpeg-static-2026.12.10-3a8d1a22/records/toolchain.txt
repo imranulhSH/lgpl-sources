@@ -1,0 +1,5 @@
+FFmpeg's six libraries, libbluray.a and libdav1d.a: Xcode 27.2 (27B52), visionOS (XROS) 27.2 SDK (24N120),
+  Apple clang version 21.0.0 (clang-2100.4.1.1), target arm64-apple-xros27.0,
+  built 2026-12-10T20:22:25Z (xros-arm64)
+meson 1.11.2, ninja 1.13.2, pkg-config 2.5.1
+  (as the build log records them)

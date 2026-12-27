@@ -1,0 +1,9 @@
+Android NDK 28.2.13676358 (r28c), API 26
+Android (13624864, +pgo, -bolt, +lto, -mlgo, based on r530567e) clang version 19.0.1
+CMake 4.4.0, Unix Makefiles
+GNU Make 3.81
+macOS 27.2.1, arm64
+
+The four config headers, compile settings and link commands in configure/ are
+from a fresh build with the shipped script. Absolute paths of the work and
+toolchain directories are represented as $BUILD and $NDK.

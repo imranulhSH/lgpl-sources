@@ -1,0 +1,5 @@
+Android NDK 28.2.13676358 (r28c)
+Android (13624864, +pgo, -bolt, +lto, -mlgo, based on r530567e) clang version 19.0.1 (https://android.googlesource.com/toolchain/llvm-project 97a699bf4812a18fb657c2779f5296a4ab2694d2)
+NASM version 3.02 (x86_64 only)
+GNU Make 3.81
+macOS 27.2.1, arm64

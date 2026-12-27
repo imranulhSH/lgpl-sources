@@ -16,6 +16,8 @@ changes to it, or what is needed to rebuild it.
 
 | Release tag | App builds | Libraries (LGPL in bold) | How the app links them |
 |---|---|---|---|
+| [`android-ffmpeg-8.1.2-0bee6875`](android-ffmpeg-8.1.2-0bee6875/) | Nsuve for Android builds matching the published library hashes | **FFmpeg 8.1.2** (unmodified) | Shared libraries `libavcodec.so`, `libavutil.so`, `libswresample.so` |
+| [`android-libsmb2-aff9fa6-05fb39ef`](android-libsmb2-aff9fa6-05fb39ef/) | Nsuve for Android builds matching the published library hashes | **libsmb2** (2 patches) | Shared library `libsmb2.so` |
 | [`ios-1.0.1-ffmpeg-runtime-94a31390`](ios-1.0.1-ffmpeg-runtime-94a31390/) | Nsurator for iPhone and iPad 1.0.1 (build 101) | **FFmpeg 8.1** (7 patches), **libbluray 1.4.1** (3 changes), **libudfread** (1.2.0 plus 3 upstream commits), dav1d 1.5.4 | Dynamic framework `VisionPlayerCoreFFmpegRuntime.framework` |
 | [`ios-ffmpeg-runtime-2026.10.10.1-80fcefa1`](ios-ffmpeg-runtime-2026.10.10.1-80fcefa1/) | Nsurator for iPhone and iPad 1.0.3 (build 103) and 1.0.4 (build 104) | **FFmpeg 8.1.2** (13 patches), **libbluray 1.4.1** (4 patches), **libudfread 1.2.0**, dav1d 1.5.3 | Dynamic framework `NsuratorPlayerCoreFFmpegRuntime.framework` |
 | [`ios-ffmpeg-runtime-2026.11.08.2-37fd490c`](ios-ffmpeg-runtime-2026.11.08.2-37fd490c/) | Nsuve (formerly Nsurator) for iPhone and iPad 1.2.1 (build 127) | **FFmpeg 8.1.2** (14 patches), **libbluray 1.4.1** (4 patches), **libudfread 1.2.0**, dav1d 1.5.3 | Dynamic framework `NsuratorPlayerCoreFFmpegRuntime.framework` |
@@ -57,7 +59,8 @@ release has:
 - `<tag>-patches.tar.gz`: our patch series and change notices (not present
   when nothing was changed);
 - `<tag>-patched-sources.tar.xz`: the source tree after our patches, which is
-  what the build compiled (not present when nothing was changed);
+  what the build compiled (not present when nothing was changed). Android
+  libsmb2 uses the original build input name `libsmb2.tar.gz` for this archive;
 - `<tag>-build-scripts-and-records.tar.gz`: the release's folder from this
   repository (everything except `release-assets.sha256`);
 - `SHA256SUMS`.
@@ -74,7 +77,10 @@ the repository.
 
 ## Rebuilding
 
-All builds need a Mac with Xcode. Each folder's `build/` directory keeps the
+Android builds use the Android NDK r28c on macOS. FFmpeg also needs
+nasm and libsmb2 needs CMake. Follow the corresponding Android README.
+
+Apple builds need a Mac with Xcode. Each folder's `build/` directory keeps the
 scripts in the layout they had in our repositories, so they run from there.
 In short:
 
@@ -106,6 +112,9 @@ Do not use `full` if you want to rebuild what the apps ship.
 
 ## Replacing a library in the app
 
+- **Android.** Each Android release has instructions for building a
+  compatible shared library and installing an APK signed with your own
+  key on a test device. Keep the original installation and its data safe.
 - **iPhone and iPad.** Both libraries are dynamic frameworks. Build a
   framework with the same name, install name and exported symbols (each
   folder lists the symbols the app uses), put it in the app's `Frameworks`
@@ -188,6 +197,8 @@ Nsurator 应用本身不开源，其源代码不在这里。本仓库只包含�
 
 | Release 标签 | 应用版本 | 库（粗体为 LGPL） | 链接方式 |
 |---|---|---|---|
+| `android-ffmpeg-8.1.2-0bee6875` | Nsuve Android 版，按库文件的校验值核对 | **FFmpeg 8.1.2**（原版） | 动态库 `libavcodec.so`、`libavutil.so`、`libswresample.so` |
+| `android-libsmb2-aff9fa6-05fb39ef` | Nsuve Android 版，按库文件的校验值核对 | **libsmb2**（2 个补丁） | 动态库 `libsmb2.so` |
 | `ios-1.0.1-ffmpeg-runtime-94a31390` | Nsurator iPhone/iPad 1.0.1（101） | **FFmpeg 8.1**（7 个补丁）、**libbluray 1.4.1**（3 处修改）、**libudfread**（1.2.0 之后 3 个上游提交）、dav1d 1.5.4 | 动态框架 `VisionPlayerCoreFFmpegRuntime.framework` |
 | `ios-ffmpeg-runtime-2026.10.10.1-80fcefa1` | Nsurator iPhone/iPad 1.0.3（103）和 1.0.4（104） | **FFmpeg 8.1.2**（13 个补丁）、**libbluray 1.4.1**（4 个补丁）、**libudfread 1.2.0**、dav1d 1.5.3 | 动态框架 `NsuratorPlayerCoreFFmpegRuntime.framework` |
 | `ios-ffmpeg-runtime-2026.11.08.2-37fd490c` | Nsuve（原 Nsurator）iPhone/iPad 1.2.1（127） | **FFmpeg 8.1.2**（14 个补丁）、**libbluray 1.4.1**（4 个补丁）、**libudfread 1.2.0**、dav1d 1.5.3 | 动态框架 `NsuratorPlayerCoreFFmpegRuntime.framework` |
@@ -226,7 +237,11 @@ Mac 构建只有 2026-09-24 及之后的构建对外发布过。
 
 ### 重新构建
 
-都需要装有 Xcode 的 Mac。各目录的 `build/` 保留了脚本在我们仓库中的目录结构，可以
+Android 构建在 macOS 上使用 Android NDK r28c。FFmpeg 还需要 nasm，libsmb2
+还需要 CMake。各自的 README 提供重建与核对步骤。Android 版 libsmb2 的已打补丁
+源码包保留了构建时的文件名 `libsmb2.tar.gz`。
+
+Apple 平台需要装有 Xcode 的 Mac。各目录的 `build/` 保留了脚本在我们仓库中的目录结构，可以
 直接运行，具体命令见各目录 README。这些 Release 中的构建脚本默认使用 `full`
 配置，会加入 FFmpeg 视为 GPL 的库（播放核心从 `ebfc8a0` 起默认改为 `base`）；
 应用使用的是 `base` 配置，本仓库的说明都设置了 `base`，如需重建与应用一致的版本，
@@ -234,6 +249,8 @@ Mac 构建只有 2026-09-24 及之后的构建对外发布过。
 
 ### 在应用中替换库
 
+- **Android** 的两个发布目录都说明了如何构建兼容的动态库，在测试设备上安装
+  自行签名的 APK。保留原设备的安装和数据，避免卸载导致文件或密钥丢失。
 - **iPhone 与 iPad**：两个库都是动态框架。做一个同名、同 install name、导出相同
   符号（各目录列出了应用用到的符号）的框架，放进应用的 `Frameworks` 目录，再用你
   自己的开发者证书和包含你设备的描述文件重新签名。iOS 只运行 Apple 或此类证书签名

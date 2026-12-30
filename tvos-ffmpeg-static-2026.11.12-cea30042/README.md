@@ -7,8 +7,10 @@ libbluray, libudfread and dav1d code inside Nsuve for Apple TV.
 
 ## Which app builds use it
 
-Nsuve for Apple TV, from its first distributed build. No build has been
-distributed yet; the version and build number are added here when one ships.
+Nsuve for Apple TV 1.2.1 (build 3), the first version on the App Store, through
+1.2.4 (build 1). From 1.2.5 (build 1) on, the app uses
+`tvos-ffmpeg-static-2026.12.11-8cf82979`: the same sources and patches, built
+again with Xcode 27.2.
 The app links the libraries of the shared player core's tvOS build of
 2026-11-12 (core commit `2e5da9da`; `build/nsurator-player-core-2e5da9d/`
 here holds the recipe).
@@ -212,8 +214,9 @@ executable runs only in a copy of the app that you sign and install yourself.
 本目录和同名 Release 是 Nsuve Apple TV 版中 FFmpeg 8.1.2、
 libbluray 1.4.1、libudfread 1.2.0、dav1d 1.5.3 的对应源码。
 
-- 适用版本：Apple TV 版从第一个对外发布的构建起使用这套库；目前还没有对外发布过，
-  发布时在这里补上版本号和构建号。应用链接的是共用播放内核的 tvOS 构建配方在
+- 适用版本：Apple TV 版 1.2.1（构建 3，第一个上架的版本）到 1.2.4（构建 1）。1.2.5（构建 1）
+  起改用 `tvos-ffmpeg-static-2026.12.11-8cf82979`：源码和补丁相同，用 Xcode 27.2 重新
+  构建。应用链接的是共用播放内核的 tvOS 构建配方在
   2026-11-12、内核提交 `2e5da9da` 上构建出的库（配方在 `build/nsurator-player-core-2e5da9d/`）。
 - 这些库**静态链接**进应用主程序 `NsuratorTV.app/NsuratorTV`（在设备上叫 Nsuve），共 8 个
   静态库，SHA-256 见 `records/static-libraries-appletvos-arm64.sha256`；标签末尾的 8 位

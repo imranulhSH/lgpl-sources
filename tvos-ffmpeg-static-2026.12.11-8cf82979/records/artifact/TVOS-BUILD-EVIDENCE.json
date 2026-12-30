@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "builtAtUTC": "2026-12-11T19:05:00.451931+00:00",
+  "sourceCommit": "ff16858c5f7c7338981e79d743df9d2fef6727de",
+  "trackedDiffSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "gitStatus": "",
+  "untrackedSourceSHA256": {},
+  "xcode": "Xcode 27.2\nBuild version 27B52",
+  "scope": "Static artifact build and platform metadata only. Playback, rendering and HDMI unverified.",
+  "libraries": {
+    "dependencies/appletvos-arm64/lib/libbluray.a": "802b6539ad8f8360954708eee1b5762bfa81fbd8e123ecdc2509b91b55e196b1",
+    "dependencies/appletvos-arm64/lib/libdav1d.a": "bf32fcdd004f12a85059de7a9a19ef5f1c936f2937ef85e93dc2f6d35c7a3501",
+    "dependencies/appletvsimulator-arm64/lib/libbluray.a": "7df68bb07b355b52a95508a34efcdef36fe0f31d70af7f81afe57e55542a048a",
+    "dependencies/appletvsimulator-arm64/lib/libdav1d.a": "45668bcee7f49e8f5d4602965fbe3fdc6ea26b9f1161f844bffa8f5bdbb3800c",
+    "install/appletvos-arm64/lib/libavcodec.a": "79f29b0d4d53f54af09f2a485ac6e3dccbf00f14c736588730c596dd2cf745f7",
+    "install/appletvos-arm64/lib/libavfilter.a": "7d1066a11b1ab0032bf33de566e84c76b80dafee6c94c8876345cef1f28b2dbe",
+    "install/appletvos-arm64/lib/libavformat.a": "ba2ae7d326c05e1bf1692851ddc063293408811ea17d634611906a1eceada04d",
+    "install/appletvos-arm64/lib/libavutil.a": "41bf04088b82e2a68d85ad96134b51e3b07affe6ea6b675d3b52fdd1aa6e3c74",
+    "install/appletvos-arm64/lib/libswresample.a": "b1901309183be04a885b92c3e0169c385d62d5c4217b88fb3d2782ca1756a973",
+    "install/appletvos-arm64/lib/libswscale.a": "85902eeff5fb66c471cf373c380697fb9eefb623e7fba868fcc5b1c9005af0f1",
+    "install/appletvsimulator-arm64/lib/libavcodec.a": "25502021b12ef15b291a8f3df0c7161b11de38a8c752e064b5880696dfb304a8",
+    "install/appletvsimulator-arm64/lib/libavfilter.a": "c8ff08afbe90bda61111e0d76f7c273f0779c40761faadfe5df39b3377b9d1cf",
+    "install/appletvsimulator-arm64/lib/libavformat.a": "e189fe02ddfbf43c8ff8dc932df0e9e57ce69e61fc5d6c21b4c73d3be5fd2ed2",
+    "install/appletvsimulator-arm64/lib/libavutil.a": "0ff537b914c9b56924835b92400ed1c8a1b7d3100c5936e27da7d434cc04386a",
+    "install/appletvsimulator-arm64/lib/libswresample.a": "2bb9c1e4c1263eb0dfedff0130729128e1f294a94b02060b8a27a06e1a5e804b",
+    "install/appletvsimulator-arm64/lib/libswscale.a": "d9ee018345b3ee93169b8863e64071dbd7863f7a6cefad485fe0fd7ef9a5312d"
+  }
+}

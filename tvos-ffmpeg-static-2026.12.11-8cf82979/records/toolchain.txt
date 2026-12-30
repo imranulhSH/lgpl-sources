@@ -1,0 +1,12 @@
+Xcode 27.2 (27B52), tvOS (AppleTVOS) 27.2 SDK,
+  targets arm64-apple-tvos17.0 (appletvos-arm64) and
+  arm64-apple-tvos17.0-simulator (appletvsimulator-arm64),
+  compiler flags -fembed-bitcode -fPIC;
+  build recorded 2026-12-11T19:05:00Z at player core commit
+  ff16858c5f7c7338981e79d743df9d2fef6727de
+pkg-config for FFmpeg's configure: /opt/homebrew/bin/pkg-config
+  (as the configure line records it; its version is not in these records)
+meson and ninja: versions not kept (this build's logs were not)
+
+The compiler that Xcode 27.2 (27B52) reports, read on 2026-12-30:
+  Apple clang version 21.0.0 (clang-2100.4.1.1)

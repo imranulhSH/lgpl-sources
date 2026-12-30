@@ -33,7 +33,8 @@ changes to it, or what is needed to rebuild it.
 | [`visionos-ffmpeg-static-2026.11.11-e9f11afc`](visionos-ffmpeg-static-2026.11.11-e9f11afc/) | None: replaced by `visionos-ffmpeg-static-2026.11.12-10903474` before any build was distributed (the same sources and 17 patches; the new one adds two Matroska patches) | **FFmpeg 8.1.2** (13 patches), **libbluray 1.4.1** (4 patches), **libudfread 1.2.0**, dav1d 1.5.3 | Static, inside the app executable |
 | [`visionos-ffmpeg-static-2026.11.12-10903474`](visionos-ffmpeg-static-2026.11.12-10903474/) | Nsuve for Apple Vision Pro 1.2.1 (build 1) through 1.2.5 (build 1) | **FFmpeg 8.1.2** (15 patches), **libbluray 1.4.1** (4 patches), **libudfread 1.2.0**, dav1d 1.5.3 | Static, inside the app executable |
 | [`visionos-ffmpeg-static-2026.12.10-3a8d1a22`](visionos-ffmpeg-static-2026.12.10-3a8d1a22/) | Nsuve for Apple Vision Pro, from 1.2.6 (build 1) | **FFmpeg 8.1.2** (15 patches), **libbluray 1.4.1** (4 patches), **libudfread 1.2.0**, dav1d 1.5.3 | Static, inside the app executable |
-| [`tvos-ffmpeg-static-2026.11.12-cea30042`](tvos-ffmpeg-static-2026.11.12-cea30042/) | Nsuve for Apple TV, from its first distributed build (none yet) | **FFmpeg 8.1.2** (15 patches), **libbluray 1.4.1** (4 patches), **libudfread 1.2.0**, dav1d 1.5.3 | Static, inside the app executable |
+| [`tvos-ffmpeg-static-2026.11.12-cea30042`](tvos-ffmpeg-static-2026.11.12-cea30042/) | Nsuve for Apple TV 1.2.1 (build 3) through 1.2.4 (build 1) | **FFmpeg 8.1.2** (15 patches), **libbluray 1.4.1** (4 patches), **libudfread 1.2.0**, dav1d 1.5.3 | Static, inside the app executable |
+| [`tvos-ffmpeg-static-2026.12.11-8cf82979`](tvos-ffmpeg-static-2026.12.11-8cf82979/) | Nsuve for Apple TV, from 1.2.5 (build 1); current: 1.3.3 (build 1) | **FFmpeg 8.1.2** (15 patches), **libbluray 1.4.1** (4 patches), **libudfread 1.2.0**, dav1d 1.5.3 | Static, inside the app executable |
 
 Each folder's README gives the exact source pins, the configure flags, how to
 rebuild, how to replace the library in the app, and anything we could not pin.
@@ -214,7 +215,8 @@ Nsurator 应用本身不开源，其源代码不在这里。本仓库只包含�
 | `visionos-ffmpeg-static-2026.11.11-e9f11afc` | 无：在任何构建对外发布之前已由 `visionos-ffmpeg-static-2026.11.12-10903474` 取代（源码和 17 个补丁相同；新版多两个 Matroska 补丁） | **FFmpeg 8.1.2**（13 个补丁）、**libbluray 1.4.1**（4 个补丁）、**libudfread 1.2.0**、dav1d 1.5.3 | 静态链接进应用主程序 |
 | `visionos-ffmpeg-static-2026.11.12-10903474` | Nsuve Apple Vision Pro 版 1.2.1（build 1）至 1.2.5（build 1） | **FFmpeg 8.1.2**（15 个补丁）、**libbluray 1.4.1**（4 个补丁）、**libudfread 1.2.0**、dav1d 1.5.3 | 静态链接进应用主程序 |
 | `visionos-ffmpeg-static-2026.12.10-3a8d1a22` | Nsuve Apple Vision Pro 版，从 1.2.6（build 1）起 | **FFmpeg 8.1.2**（15 个补丁）、**libbluray 1.4.1**（4 个补丁）、**libudfread 1.2.0**、dav1d 1.5.3 | 静态链接进应用主程序 |
-| `tvos-ffmpeg-static-2026.11.12-cea30042` | Nsuve Apple TV 版，从第一个对外发布的构建起（尚未发布） | **FFmpeg 8.1.2**（15 个补丁）、**libbluray 1.4.1**（4 个补丁）、**libudfread 1.2.0**、dav1d 1.5.3 | 静态链接进应用主程序 |
+| `tvos-ffmpeg-static-2026.11.12-cea30042` | Nsuve Apple TV 版 1.2.1（构建 3）到 1.2.4（构建 1） | **FFmpeg 8.1.2**（15 个补丁）、**libbluray 1.4.1**（4 个补丁）、**libudfread 1.2.0**、dav1d 1.5.3 | 静态链接进应用主程序 |
+| `tvos-ffmpeg-static-2026.12.11-8cf82979` | Nsuve Apple TV 版 1.2.5（构建 1）起，目前最新 1.3.3（构建 1） | **FFmpeg 8.1.2**（15 个补丁）、**libbluray 1.4.1**（4 个补丁）、**libudfread 1.2.0**、dav1d 1.5.3 | 静态链接进应用主程序 |
 
 每个目录的 README 写明了确切的源码版本与哈希、配置参数、重新构建和替换的方法，
 以及无法锁定的部分。
